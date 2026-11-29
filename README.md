@@ -5,8 +5,9 @@
 1. Install Node.js version **22.22.2 or newer**
 2. Clone the repo:
 ```bash
-git clone git@github.com:erisan-noroff/compile-javascript-2.git
+git clone -b workflow https://github.com/erisan-noroff/workflow-repo-ca.git
 ```
+
 3. Navigate to the folder
 ```bash
 cd <file location you saved the repo to>
