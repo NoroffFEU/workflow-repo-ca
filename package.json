@@ -6,15 +6,19 @@
   "scripts": {
     "dev": "npx tailwindcss -i ./css/input.css -o ./css/style.css --watch",
     "prepare": "husky",
-    "test": "vitest run"
+    "test": "vitest run",
+    "serve": "http-server . -p 3000 -a localhost"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "dotenv": "^18.0.10",
     "eslint": "^10.16.0",
     "globals": "^17.14.0",
+    "http-server": "^14.1.1",
     "husky": "^9.1.7",
     "jsdom": "^31.0.1",
     "lint-staged": "^17.6.3",
