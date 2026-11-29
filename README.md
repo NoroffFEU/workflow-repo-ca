@@ -32,7 +32,12 @@ npm test
 ```
 ### E2E (Playwright)
 1. Copy `.env.example` to a new `.env` file in the project root and fill in the credentials of a registered Noroff user.
-2. Run Playwright tests using
+> Required variables in `.env` file: `TEST_USER_EMAIL` and `TEST_USER_PASSWORD`.
+2. Install Playwright test browser
 ```bash
-npx playwright tests
+npx playwright install
+```
+3. Run Playwright tests using
+```bash
+npx playwright test
 ```
